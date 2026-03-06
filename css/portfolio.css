@@ -7,7 +7,7 @@ html {
   scroll-behavior: smooth;
 }
 
-.resume{
+.resume {
     width: 20%;
     display: block;
     padding: 20px 40px;
@@ -393,4 +393,5 @@ footer a {
 
 footer a:hover {
   color: #4083C0;
+
 }
